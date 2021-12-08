@@ -49,4 +49,18 @@ and run
 after install, check in settings/templates -> raspi template and in the 7 resources, click on the telegraf.
 run the telegraph with the given url for tepmplate/config
 
- 
+ install mosquito and client
+sudo apt-get install mosquitto mosquitto-clients
+tests:
+mosquitto_pub -h localhost -t sensor/temperature -m 22.5
+mosquitto_sub -h localhost -t "sensor/temperature"
+
+change config to accept external connections
+sudo nano /etc/mosquitto/mosquitto.conf 
+
+add:
+listener 1883
+allow_anonymous true
+
+restart service
+
