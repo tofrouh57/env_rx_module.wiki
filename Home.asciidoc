@@ -3,13 +3,12 @@ user password ubuntu/ubuntu
 
 arch ARM V8
 
-ssh issue/
+ssh issue:
 remove IP from home/.ssh/know-hosts
 
-https://docs.influxdata.com/influxdb/v2.1/install/?t=Raspberry+Pi
+RTFM here: https://docs.influxdata.com/influxdb/v2.1/install/?t=Raspberry+Pi
 
-find package name here for ubuntu arm 64:
-https://portal.influxdata.com/downloads/
+find package name here for ubuntu arm 64: https://portal.influxdata.com/downloads/
 
 example:
 wget -qO- https://repos.influxdata.com/influxdb.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/influxdb.gpg > /dev/null
@@ -57,7 +56,6 @@ mosquitto_sub -h localhost -t "sensor/temperature"
 
 change config to accept external connections
 sudo nano /etc/mosquitto/mosquitto.conf 
-
 add:
 listener 1883
 allow_anonymous true
@@ -67,12 +65,11 @@ restart service
 
 
 
-telegraf config:
-https://docs.influxdata.com/telegraf/v1.20/administration/configuration/
+telegraf config doc : https://docs.influxdata.com/telegraf/v1.20/administration/configuration/
 
-
-
+telegraph service description here:
 /etc/systemd/system/multi-user.target.wants$ cat telegraf.service 
+
 
 Configuration file locations
 Use the --config flag to specify the configuration file location:
