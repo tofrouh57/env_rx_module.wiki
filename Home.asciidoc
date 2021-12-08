@@ -87,3 +87,9 @@ telegraf --config /home/ubuntu/telegraf.conf
 INFLUX_HOST=http://localhost:8086
 INFLUX_TOKEN=zRKikrLzy77NCT59ZHVtUxeDVbz5S7BkH6bqWTKBVWss6RtDmt6yFrrmcGLjW1zAX7QveogS2BuG6kdF2TCvUA==
 INFLUX_ORG=home
+
+
+one conf file in /etc/telegraf seems to be mandatory.
+further configs to be put in /etc/telegraf/telegraf.d
+
+
