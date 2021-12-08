@@ -1,0 +1,30 @@
+# Configuration for telegraf agent
+[agent]
+  interval = "10s"
+  round_interval = true
+  metric_batch_size = 1000
+  metric_buffer_limit = 10000
+  collection_jitter = "0s"
+  flush_interval = "10s"
+  flush_jitter = "0s"
+  precision = ""
+  debug = false
+  quiet = false
+  logfile = ""
+  hostname = ""
+  omit_hostname = false
+[[outputs.influxdb_v2]]
+  urls = ["http://localhost:8086"]
+  token = "zRKikrLzy77NCT59ZHVtUxeDVbz5S7BkH6bqWTKBVWss6RtDmt6yFrrmcGLjW1zAX7QveogS2BuG6kdF2TCvUA=="
+  organization = "home"
+  bucket = "testenv"
+[[inputs.mqtt_consumer]]
+  servers = ["tcp://127.0.0.1:1883"]
+  topics = [
+    "environment/51/#",
+    "environment/52/#",
+  ]  
+  topic_tag = "topic"
+  client_id = "RFBridge"
+  data_type = "float"
+  data_format = "value"
