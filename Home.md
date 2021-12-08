@@ -46,3 +46,7 @@ go to settings/templaes paste yaml url out of repo:
 https://github.com/influxdata/community-templates/tree/master/raspberry-pi
 and run
 
+after install, check in settings/templates -> raspi template and in the 7 resources, click on the telegraf.
+run the telegraph with the given url for tepmplate/config
+
+ 
