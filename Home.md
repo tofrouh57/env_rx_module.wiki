@@ -34,4 +34,15 @@ apt-get update
 apt install -y telegraf
 apt install influxdb2-cli
 
+create a default config:
+influx config create -n default -u http://localhost:8086 -o home -t zRKikrLzy77NCT59ZHVtUxeDVbz5S7BkH6bqWTKBVWss6RtDmt6yFrrmcGLjW1zAX7QveogS2BuG6kdF2TCvUA==  -a
+
+
+This configures a new profile named default and makes the profile active so your influx CLI commands run against the specified InfluxDB instance.
+
+
+COonfigure raspi monitoring in influx:
+go to settings/templaes paste yaml url out of repo:
+https://github.com/influxdata/community-templates/tree/master/raspberry-pi
+and run
 
