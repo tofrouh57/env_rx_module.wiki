@@ -64,3 +64,29 @@ allow_anonymous true
 
 restart service
 
+
+
+
+telegraf config:
+https://docs.influxdata.com/telegraf/v1.20/administration/configuration/
+
+
+
+/etc/systemd/system/multi-user.target.wants$ cat telegraf.service 
+
+Configuration file locations
+Use the --config flag to specify the configuration file location:
+
+Filename and path, for example: --config /etc/default/telegraf
+Remote URL endpoint, for example: --config "http://remote-URL-endpoint"
+Use the --config-directory flag to include files ending with .conf in the specified directory in the Telegraf configuration.
+
+On most systems, the default locations are /etc/telegraf/telegraf.conf for the main configuration file and /etc/telegraf/telegraf.d for the directory of configuration files.
+
+
+demarrer telegraf
+telegraf --config /home/ubuntu/telegraf.conf
+
+INFLUX_HOST=http://localhost:8086
+INFLUX_TOKEN=zRKikrLzy77NCT59ZHVtUxeDVbz5S7BkH6bqWTKBVWss6RtDmt6yFrrmcGLjW1zAX7QveogS2BuG6kdF2TCvUA==
+INFLUX_ORG=home
