@@ -11,3 +11,5 @@ curl --request POST \
         |> filter(fn: (r) => r["topic"] == "environment/51/temp")
         |> aggregateWindow(every: 2h3ms, fn: mean, createEmpty: false)
         |> yield(name: "mean")'
+
+remove aggregate for raw values
